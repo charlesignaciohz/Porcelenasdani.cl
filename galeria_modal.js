@@ -24,7 +24,7 @@ function obtenerDetallesObra(tituloObra) {
     }
 }
 
-// 2. Función que crea e inserta la estructura HTML del modal en el DOM (Indicador 8)
+// 2. Función que crea e inserta la estructura HTML del modal en el DOM
 function crearModalEnDOM() {
     if (document.getElementById("modal-detalle-obra")) {
         return;
