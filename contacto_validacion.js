@@ -79,6 +79,4 @@ function iniciarValidacionContacto() {
         formulario.addEventListener("submit", validarFormularioCompleto);
     }
 }
-
-// Arrancamos el script al cargar el archivo
 iniciarValidacionContacto();
