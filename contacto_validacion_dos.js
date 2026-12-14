@@ -43,5 +43,4 @@ function iniciarDeteccionAsunto() {
     }
 }
 
-// Ejecutar al cargar el archivo
 iniciarDeteccionAsunto();
